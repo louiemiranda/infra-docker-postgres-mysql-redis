@@ -2,8 +2,6 @@
 
 A generic infrastructure Docker setup for PostgreSQL, MySQL, and Redis with Docker Compose.
 
-**Author:** [jlxm.xyz](https://jlxm.xyz)
-
 ## Overview
 
 This project provides a complete, production-ready Docker Compose configuration for running PostgreSQL, MySQL, and Redis together in isolated containers with proper networking, volume persistence, and health checks.
@@ -274,8 +272,8 @@ infra-docker-postgres-mysql-redis/
 
 ## License
 
-This project is authored by [jlxm.xyz](https://jlxm.xyz)
+MIT License
 
 ## Support
 
-For issues or contributions, please check the repository or contact the author.
+For issues or contributions, please check the repository.
